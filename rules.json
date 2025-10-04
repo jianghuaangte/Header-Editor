@@ -1,0 +1,91 @@
+{
+	"request": [
+		{
+			"enable": true,
+			"name": "bgithub",
+			"ruleType": "redirect",
+			"matchType": "regexp",
+			"pattern": "^http(s?)://github\\.com/(.*)",
+			"exclude": "",
+			"group": "Github",
+			"isFunction": false,
+			"action": "redirect",
+			"to": "https://bgithub.xyz/$2"
+		},
+		{
+			"enable": true,
+			"name": "Docker Hub",
+			"ruleType": "redirect",
+			"matchType": "regexp",
+			"pattern": "http(s?)://hub\\.docker\\.com/(.*)",
+			"exclude": "",
+			"group": "Docker",
+			"isFunction": false,
+			"action": "redirect",
+			"to": "https://docker.yomansunter.com/$2"
+		},
+		{
+			"enable": true,
+			"name": "Github Raw",
+			"ruleType": "redirect",
+			"matchType": "regexp",
+			"pattern": "^http(s?)://raw.(bgithub|githubusercontent)\\.(com|xyz)/(.*)$",
+			"exclude": "",
+			"group": "Github",
+			"isFunction": false,
+			"action": "redirect",
+			"to": "https://ghproxy.net/https://raw.githubusercontent.com/$4"
+		},
+		{
+			"enable": false,
+			"name": "KKGithub",
+			"ruleType": "redirect",
+			"matchType": "regexp",
+			"pattern": "http(s?)://github.com/(.*)",
+			"exclude": "",
+			"group": "Github",
+			"isFunction": false,
+			"action": "redirect",
+			"to": "https://kkgithub.com/$2"
+		},
+		{
+			"enable": false,
+			"name": "nite07",
+			"ruleType": "redirect",
+			"matchType": "regexp",
+			"pattern": "http(s?)://github.com/(.*)",
+			"exclude": "",
+			"group": "Github",
+			"isFunction": false,
+			"action": "redirect",
+			"to": "https://g.nite07.org/$2"
+		},
+		{
+			"enable": true,
+			"name": "Github Download",
+			"ruleType": "redirect",
+			"matchType": "regexp",
+			"pattern": "^http(s?)://b?github\\.(com|xyz)/(.*)(?=releases\\/download)(.*)$",
+			"exclude": "",
+			"group": "Github",
+			"isFunction": false,
+			"action": "redirect",
+			"to": "https://ghproxy.net/https://github.com/$3$4"
+		},
+		{
+			"enable": true,
+			"name": "Github Download Zip",
+			"ruleType": "redirect",
+			"matchType": "regexp",
+			"pattern": "^http(s?)://b?github\\.(com|xyz)/(.*)(?=archive\\/refs\\/heads)(.*)$",
+			"exclude": "",
+			"group": "Github",
+			"isFunction": false,
+			"action": "redirect",
+			"to": "https://ghproxy.net/https://github.com/$3$4"
+		}
+	],
+	"sendHeader": [],
+	"receiveHeader": [],
+	"receiveBody": []
+}
